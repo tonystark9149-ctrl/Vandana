@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Final Surprise 🎉</title>
+
+<style>
+
+body{
+text-align:center;
+font-family:Arial;
+background:#ffd6e7;
+overflow:hidden;
+padding-top:80px;
+}
+
+h1{
+color:#ff2e7a;
+}
+
+button{
+padding:15px 25px;
+font-size:18px;
+border:none;
+background:#ff2e7a;
+color:white;
+border-radius:25px;
+cursor:pointer;
+}
+
+#message{
+display:none;
+font-size:22px;
+margin-top:30px;
+color:#b30059;
+max-width:600px;
+margin-left:auto;
+margin-right:auto;
+line-height:1.6;
+}
+
+/* floating hearts */
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:float 6s linear infinite;
+opacity:0.8;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(100vh);
+}
+
+100%{
+transform:translateY(-10vh);
+}
+
+}
+
+</style>
+
+<script>
+
+function showMessage(){
+document.getElementById("message").style.display="block";
+}
+
+</script>
+
+</head>
+
+<body>
+
+<h1>Happy Birthday Vandhana 🎂</h1>
+
+<p>Click below to open your secret message 💌</p>
+
+<button onclick="showMessage()">Open Secret Message</button>
+
+<div id="message">
+<img src="vandhana.PNG" width="250" style="border-radius:15px; margin-bottom:20px;">
+<p>
+Hey Vandhana,<br><br>
+
+If you are reading this,<br>
+it means you found the secret message.<br><br>
+
+I just wanted to tell you that you are amazing,<br>
+and you deserve all the happiness in the world.<br><br>
+
+Happy Birthday to the most wonderful and my favourite person with
+lots of love Vandhana 🐼<br><br>
+
+Enjoy your day 🐼🎂
+</p>
+
+</div>
+
+<!-- floating hearts -->
+
+<div class="heart" style="left:10%">❤️</div>
+<div class="heart" style="left:25%">💖</div>
+<div class="heart" style="left:40%">❤️</div>
+<div class="heart" style="left:55%">💗</div>
+<div class="heart" style="left:70%">❤️</div>
+<div class="heart" style="left:85%">💖</div>
+
+</body>
+</html>
